@@ -1,6 +1,6 @@
-<img align="right" src="assets/portrait-photo.jpg" width="164" alt="Xi Zhao" />
-
 # Xi Zhao
+
+<img align="right" src="assets/portrait-photo.jpg" width="164" alt="Xi Zhao" />
 
 **AI Solutions Architect · Physics PhD**
 
