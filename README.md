@@ -12,7 +12,7 @@ Email: zx4612@mail.ustc.edu.cn · WeChat ID: **sincerely1019** · Official Accou
 
 <br clear="all" />
 
-## Selected work
+## Selected projects
 
 ### [OpenQuantum](https://github.com/xi-zhao/OpenQuantum)
 
@@ -20,23 +20,29 @@ Email: zx4612@mail.ustc.edu.cn · WeChat ID: **sincerely1019** · Official Accou
 
 An open-source quantum agent platform built on DeepSeek Harness. It brings quantum applications, algorithms, hardware, and messaging interfaces into one working environment.
 
-Open source · Featured by awesome-dsh-plugin and dsh.io
+### [CyberEinstein](https://github.com/xi-zhao/CyberEinstein)
+
+*AI for scientific discovery*
+
+An AI scientist in development. It maps research fields, organizes literature investigations, and preserves study records as a foundation for original research.
 
 ### [RunThePaper](https://github.com/xi-zhao/RunThePaper)
 
-*Scientific research automation*
+*Executable research*
 
-An agent that moves beyond reading papers to reproducing them—from equations and code to numerical results and iteration after failure.
+An open library of 100 physics paper cases, with derivations, runnable code, data, figures, and reproduction records for researchers and agents to inspect, rerun, and extend.
 
-100+ papers reproduced autonomously
+### [FluxQ](https://github.com/xi-zhao/FluxQ)
 
-### [Fluxq](https://github.com/xi-zhao/fluxq-valid308-evidence)
+*Reproducible quantum workflows*
 
-*Quantum code generation*
+A quantum workflow runtime for coding agents and CI. It turns research intents into versioned circuits, replayable reports, and exports for Qiskit, OpenQASM 3, and Classiq.
 
-An LLM harness that turns code generation into a repair loop, combining structural checks, normalization, and targeted correction.
+### [Vibe Gaming](https://github.com/xi-zhao/vibe-gaming)
 
-Evaluated on 308 public quantum benchmarks
+*Play while your agent works*
+
+A pixel-art runner that lives inside your terminal. Play while a coding agent works, keep its output visible, and get a cue when the session goes idle.
 
 ## Experience
 
