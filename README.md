@@ -95,9 +95,15 @@ PhD in Physics from the University of Science and Technology of China, advised b
 
 ### Publications & research
 
-- **Stable molecular state in a dissipative spin-orbit coupling Fermi gas**<br>Physical Review A 108, 013311
-- **Borromean state under an imaginary magnetic field**<br>Chinese Physics B 34(3), 033101 · 2025
-- **ZAP: A Zoned Architecture and Parallelizable Compiler for FPQA**<br>IEEE Transactions on Quantum Engineering · 2026
+- **[A categorical harness for simultaneous end-to-end compilation of variational quantum programs](https://arxiv.org/abs/2612.03441)**<br>Ximo Wang, **Xi Zhao**, Rui Li, Shikun Zhang, Zheng Qin, Kai Kang, Jianbo Sun, Yichi Zhang · *arXiv:2612.03441*, 2026
+- **[QwenQPU: A Large Language Model with an Internal Quantum Processing Unit](https://github.com/xi-zhao/OpenQuantum-papers/blob/main/outputs/qwenqpu/paper/main.pdf)**<br>**Xi Zhao**, Yunlong Yu · *OpenQuantum Papers*, 2026 · [Code](https://github.com/xi-zhao/QwenQPU)
+- **Jet Impingement Cooling for High-Power Chips in Single-Phase Immersion-Cooled Servers**<br>Zuhao Liu, Zheng Zhang, Longting Li, **Xi Zhao** · *2026 6th IEEE International Conference on Energy Engineering and Power Systems (EEPS)*, 2026
+- **[Nondemolition filtering of an embedded cluster-state scar under continuous local monitoring](https://arxiv.org/abs/2609.24166)**<br>Ximo Wang, **Xi Zhao**, Xiayu Sun, Qiwei Han, Yuhang Wang, Chunxiao Du, Wenxiu Li, Hao Zhang, Rui Li · *arXiv:2609.24166*, 2026
+- **[Sparse and weak-measurement certification of graph-edge entanglement in PXP scar wavepackets](https://arxiv.org/abs/2609.24139)**<br>Ximo Wang, Yichi Zhang, Qiwei Han, **Xi Zhao**, Yuhang Wang, Chunxiao Du, Rui Li, Wenxiu Li, Hao Zhang · *arXiv:2609.24139*, 2026
+- **[Möbius-Guided Diagonal-Gate Compilation with Native Multiqubit Controlled-Phase Gates on Neutral-Atom Processors](https://arxiv.org/abs/2607.08212)**<br>Hairuo Huang, Yanwu Gu, Chen Huang, **Xi Zhao**, Meng-Jun Hu, Dong E. Liu, Jingbo Wang · *arXiv:2607.08212*, 2026
+- **[ZAP: Zoned Architecture and Performant Compiler for Field-Programmable Atom Array](https://doi.org/10.1109/TQE.2026.3696707)**<br>Chen Huang, **Xi Zhao**, Hongze Xu, Weifeng Zhuang, Meng-Jun Hu, Dong E. Liu, Jingbo Wang · *IEEE Transactions on Quantum Engineering* 7, 3103619 (2026) · [arXiv:2411.14037](https://arxiv.org/abs/2411.14037)
+- **[Three-body physics under dissipative spin–orbit coupling](https://doi.org/10.1088/1674-1056/ada43e)**<br>**Xi Zhao** · *Chinese Physics B* 34(3), 033101 (2025)
+- **[Stable molecular state under dissipative spin–orbit coupling](https://doi.org/10.1103/PhysRevA.108.013311)**<br>**Xi Zhao**, Lihong Zhou · *Physical Review A* 108(1), 013311 (2023)
 - **MAS-Flag: An Auditable Role-Structured Controller for Fixed Budget Compiler Flag Search**<br>Research work
 
 ### Selected patents
