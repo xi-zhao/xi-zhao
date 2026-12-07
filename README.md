@@ -4,58 +4,77 @@
 
 **AI Solutions Architect · Physics PhD**
 
-I build AI systems for industry and science.
+I build verifiable AI systems for science, quantum computing, and industry.
 
-Currently at Inspur Group, working on AI infra, enterprise agents, research automation, and quantum computing.
+Currently at a leading AIDC infrastructure company, working on AI infra, enterprise agents, research automation, and quantum computing.
 
-Email: zx4612@mail.ustc.edu.cn · WeChat ID: **sincerely1019** · Official Account: **AI赛博脑**
+Email: zx4612@mail.ustc.edu.cn · WeChat ID: **sincerely1019** · Official Account: **AI赛博脑** · Website: [zhao-xi.cn](https://zhao-xi.cn)
 
 <br clear="all" />
 
 ## Selected projects
 
-### [OpenQuantum](https://github.com/xi-zhao/OpenQuantum)
-
-*Quantum computing × AI agents*
-
-An open-source quantum agent platform built on DeepSeek Harness. It brings quantum applications, algorithms, hardware, and messaging interfaces into one working environment.
-
-### [CyberEinstein](https://github.com/xi-zhao/CyberEinstein)
-
-*AI for scientific discovery*
-
-An AI scientist in development. It maps research fields, organizes literature investigations, and preserves study records as a foundation for original research.
-
 ### [RunThePaper](https://github.com/xi-zhao/RunThePaper)
 
-*Executable research*
+*An executable history of science · Powered by PRAgent*
 
-An open library of 100 physics paper cases, with derivations, runnable code, data, figures, and reproduction records for researchers and agents to inspect, rerun, and extend.
+An open library of 100+ independently reconstructed physics and quantum paper cases—with derivations, runnable code, generated data, figures, and explicit reproduction boundaries (no author code required), covering *Nature*, *Science*, *PRL*, and Q-CTRL literature.
 
-### [FluxQ](https://github.com/xi-zhao/FluxQ)
+### [OneMoreBench](https://onemorebench.com)
 
-*Reproducible quantum workflows*
+*Live scientific AI index terminal & open verification protocol*
 
-A quantum workflow runtime for coding agents and CI. It turns research intents into versioned circuits, replayable reports, and exports for Qiskit, OpenQASM 3, and Classiq.
+Tracks 255 machine-verifiable scientific benchmarks and live frontier races across mathematics, quantum computing, and the physical sciences, backed by the Git-audited open registry [livesota-registry](https://github.com/xi-zhao/livesota-registry).
 
-### [Vibe Gaming](https://github.com/xi-zhao/vibe-gaming)
+### [OpenQuantum](https://github.com/xi-zhao/OpenQuantum)
 
-*Play while your agent works*
+*Open-source quantum research agent workspace*
 
-A pixel-art runner that lives inside your terminal. Play while a coding agent works, keep its output visible, and get a cue when the session goes idle.
+Connects 122 locked quantum and formal environments across Desktop, Web UI, Codex, and messaging clients, with Qiskit/MCP tooling and scientific validation. Six end-to-end manuscripts produced with it are published in [OpenQuantum-papers](https://github.com/xi-zhao/OpenQuantum-papers).
+
+### [QwenQPU](https://github.com/xi-zhao/QwenQPU)
+
+*Weight-space programming · A QPU inside a language model*
+
+Analytically compiles a 6-qubit statevector simulator into four fixed-weight standard Qwen3.5-4B layers (`Gated DeltaNet`), lifting accuracy on 48 fixed circuit tasks from **4/48 (8.3%) to 48/48 (100%)** (max probability error `1.42 × 10⁻⁵` vs. Qiskit).
+
+### [FluxQ Valid308 Evidence](https://github.com/xi-zhao/fluxq-valid308-evidence)
+
+*Verifiable quantum-programming benchmark dataset*
+
+Frozen, SHA-256-verified evaluation release for the six-model by three-surface Valid308 quantum-programming benchmark (CC BY 4.0 / MIT). Earlier workflow CLI lives at [FluxQ](https://github.com/xi-zhao/FluxQ).
+
+### [pequalbqp-proofs](https://github.com/xi-zhao/pequalbqp-proofs)
+
+*Machine-checked Lean 4 proofs for quantum computation & P vs BQP*
+
+Collaborative Lean 4 formalization challenges pinned to Physlib and Mathlib—one proof per PR with automated checking.
+
+**Also building & side projects:** [CyberEinstein](https://github.com/xi-zhao/CyberEinstein) (open-source AI scientist, early stage) · [openai-math-skill](https://github.com/xi-zhao/openai-math-skill) (prove-or-refute research skill) · [Vibe Gaming](https://github.com/xi-zhao/vibe-gaming) (terminal dino runner so you stop polling your coding agent) · [Agent TCO Calculator](https://xi-zhao.github.io/agent-tco-calculator/) (self-hosted vs. cloud API).
+
+### Selected private & in-progress systems
+
+*Closed repositories; demos and technical details available on request.*
+
+- **PRAgent** — Private paper-reproduction harness and case database powering RunThePaper, reconstructing derivations, runnable code, numerical checks, and explicit failure boundaries from papers and supplements.
+- **Rydberg AI** — Deterministic parameter compiler and simulation platform for Rydberg neutral-atom analog quantum computing (16 problem families, 19 verified Pulser/QuTiP routes, offline deployment, and independent hardware reference package verifier, tested on satellite coverage and provincial grid partitioning cases).
+- **Duo** — Zoned neutral-atom quantum compiler (`SLM || AOD`) optimizing the fidelity–compile-time Pareto frontier against 11 unmodified open-source baselines.
+- **FluxQ Benchmark** — Contract-backed quantum-programming task suites and semantic verifiers (`validation_v2`) for evaluating LLMs and coding agents.
+- **qbench** — Benchmark studying scientific decision-making under quantum execution limits, focusing on calibration blind spots and precision-driven physical inference (including Fe₂S₂ Hamiltonian tasks).
+- **Acoustic Diagnostics Agent** — Hardware sound fault analysis runtime pairing an LLM planner with constrained acoustic algorithms (FFT/PSD, STFT, envelope spectrum, Rub & Buzz), turning expert corrections into blind-tested diagnostic rules.
 
 ## Experience
 
-### Inspur Group
+### Leading AIDC Infrastructure Company
 
 **AI Solutions Architect & Postdoctoral Researcher** · 2024 — Present
 
 I lead AI projects from the first conversation to the working system—product definition, architecture, infrastructure, and delivery.
 
-- **Yuanxiaozhi Agent Cloud** — Led the move from an internal chatbot to an agent platform, covering data ingestion, structured extraction, generation, and enterprise applications.
-- **HumagWork** — Designed a local human–agent workspace for organizational information, management summaries, and cross-team alignment.
-- **SAIC Volkswagen FDE** — Worked with the intelligent-driving test team on data cleaning, test-case generation, vehicle-test automation, and AI training.
-- **Quantum Radar** — Built a quantum-industry intelligence agent for information collection, classification, structured knowledge, and trend analysis.
+- **Enterprise Agent Platform** — Led the move from an internal chatbot to a full agent platform, covering data ingestion, structured extraction, generation, and enterprise applications.
+- **Human–Agent Workspace** — Designed a local human–agent workspace for organizational information, management summaries, and cross-team alignment.
+- **Autonomous-Driving Test FDE** — Worked with an automotive intelligent-driving test team on data cleaning, test-case generation, vehicle-test automation, and AI training.
+- **Quantum Radar** — Built a quantum-industry intelligence platform for source polling, classification, structured knowledge, and trend analysis.
 
 ### Beijing Academy of Quantum Information Sciences
 
