@@ -80,7 +80,7 @@ I lead AI projects from the first conversation to the working system—product d
 
 **2023 — 2025** · Neutral-atom algorithms and quantum compilation
 
-### Yangtze Delta Region Institute of UESTC
+### Yangtze Delta Industrial Innovation Center of Quantum Science and Technology
 
 **2022 — 2023** · Quantum algorithms, chip EDA, and scientific computing
 
