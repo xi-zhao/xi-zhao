@@ -95,6 +95,8 @@ PhD in Physics from the University of Science and Technology of China, advised b
 
 ### Publications & research
 
+- **[Chuanxilu in Lean 4: A Unified Formalization, Exact Consistency Atlas, and Dual-Polarity Reasoning Benchmark for Wang Yangming's Philosophy](https://www.alphaxiv.org/abs/2612.yangminglean-dual-polarity-reasoning-benchmark)**<br>**Xi Zhao** · *alphaXiv*, 2026 · [Code](https://github.com/xi-zhao/yangming-lean)
+- **[Evaluating Coding Agents on Artifact-Backed Compiler R&D](https://www.alphaxiv.org/abs/2612.coding-agents-compiler-research)**<br>**Xi Zhao**, Zuhao Liu · *alphaXiv*, 2026
 - **[Agentic formalisation of compiler construction grounded in executable semantics](https://www.alphaxiv.org/abs/2612.agentic-formalisation-compiler-construction)**<br>**Xi Zhao**, Zuhao Liu · *alphaXiv*, 2026
 - **[A categorical harness for simultaneous end-to-end compilation of variational quantum programs](https://arxiv.org/abs/2612.03441)**<br>Ximo Wang, **Xi Zhao**, Rui Li, Shikun Zhang, Zheng Qin, Kai Kang, Jianbo Sun, Yichi Zhang · *arXiv:2612.03441*, 2026
 - **[QwenQPU: A Large Language Model with an Internal Quantum Processing Unit](https://github.com/xi-zhao/OpenQuantum-papers/blob/main/outputs/qwenqpu/paper/main.pdf)**<br>**Xi Zhao**, Yunlong Yu · *OpenQuantum Papers*, 2026 · [Code](https://github.com/xi-zhao/QwenQPU)
