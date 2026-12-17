@@ -8,7 +8,7 @@ I build verifiable AI systems for science, quantum computing, and industry.
 
 Currently at a leading AIDC infrastructure company, working on AI infra, enterprise agents, research automation, and quantum computing.
 
-Email: zx4612@mail.ustc.edu.cn · WeChat ID: **sincerely1019** · Official Account: **AI赛博脑** · Website: [zhao-xi.cn](https://zhao-xi.cn)
+Email: zx4612@mail.ustc.edu.cn · WeChat ID: **sincerely1019** · Official Account: **AI赛博脑** · Website: [zhao-xi.cn](https://zhao-xi.cn) · alphaXiv: [@xi-zhao-3](https://www.alphaxiv.org/@xi-zhao-3)
 
 <br clear="all" />
 
@@ -95,6 +95,7 @@ PhD in Physics from the University of Science and Technology of China, advised b
 
 ### Publications & research
 
+- **[Biased Superconducting Bits Meet Decoder Preprocessing: A Takagi Scaling Law and Same-Word Replay Audit for Quantum-Random Language Model Sampling](https://www.alphaxiv.org/abs/2612.takagi-scaling-quantum-random-sampling)**<br>**Xi Zhao** · *alphaXiv*, 2026 · [Code](https://github.com/xi-zhao/qrng-llm)
 - **[Chuanxilu in Lean 4: A Unified Formalization, Exact Consistency Atlas, and Dual-Polarity Reasoning Benchmark for Wang Yangming's Philosophy](https://www.alphaxiv.org/abs/2612.yangminglean-dual-polarity-reasoning-benchmark)**<br>**Xi Zhao** · *alphaXiv*, 2026 · [Code](https://github.com/xi-zhao/yangming-lean)
 - **[Evaluating Coding Agents on Artifact-Backed Compiler R&D](https://www.alphaxiv.org/abs/2612.coding-agents-compiler-research)**<br>**Xi Zhao**, Zuhao Liu · *alphaXiv*, 2026
 - **[Agentic formalisation of compiler construction grounded in executable semantics](https://www.alphaxiv.org/abs/2612.agentic-formalisation-compiler-construction)**<br>**Xi Zhao**, Zuhao Liu · *alphaXiv*, 2026
